@@ -127,6 +127,7 @@ func rotateRight(x *node) *node {
 	t2 := y.right
 	y.right = x
 	x.left = t2
+	x.update()
 	y.update()
 	return y
 }
@@ -136,6 +137,7 @@ func rotateLeft(x *node) *node {
 	t2 := y.left
 	y.left = x
 	x.right = t2
+	x.update()
 	y.update()
 	return y
 }
